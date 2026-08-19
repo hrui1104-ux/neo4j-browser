@@ -12,6 +12,7 @@ coverage/
 /e2e_tests/videos/
 mvn/
 dist/
+dist-embed/
 NOTICE.xml
 *.tgz
 *.tar.gz
